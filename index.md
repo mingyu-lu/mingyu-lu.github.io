@@ -37,7 +37,7 @@ My research broadly focuses on two complementary areas:
 
 
 ## Recent update
-* (December 2026) Two papers, Agents That Matter and PICLE-PFN, are accepted at ICLR 2027! 
+* (December 2026) Two papers, [Agents that Matter](https://arxiv.org/pdf/2605.27621) and [PICLE-PFN](https://arxiv.org/pdf/2610.32863), are accepted at ICLR 2027! 
 * (June 2026) I will be working with [Peniel Argaw](https://www.microsoft.com/en-us/research/people/penielargaw/) and [Tristan Naumann
 ](https://www.microsoft.com/en-us/research/people/tristan/) at Microsoft Research during the summer of 2026!
 * (May 2026) New paper [Agents that Matter: Optimizing Multi-Agent LLMs via Removal-Based Attribution](https://arxiv.org/pdf/2605.27621)!
