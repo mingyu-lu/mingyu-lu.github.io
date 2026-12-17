@@ -22,7 +22,7 @@ My research broadly focuses on two complementary areas:
     * Data Contributor Attribution for Diffusion Models [[*ICLR 2025*](https://arxiv.org/abs/2407.03153)]
     * SurrogateSHAP [[*ICML 2026*](https://arxiv.org/abs/2601.22276)]
   * **Agent attribution:** Quantifying individual agent contributions within multi-agent systems.
-    * Agents that Matter [[*arXiv*](https://arxiv.org/pdf/2605.27621)]
+    * Agents that Matter [[*ICLR 2027*](https://arxiv.org/pdf/2605.27621)]
   * **Feature attribution and natural language explanations:** Using natural language to interpret feature attributions and explain complex biological and treatment effects.
     * CellCLIP [[*NeurIPS 2025*](https://arxiv.org/abs/2506.06290)]
     * ALEX [[*medRxiv*](https://www.medrxiv.org/content/10.64898/2026.04.23.26351510v2)]
@@ -37,6 +37,7 @@ My research broadly focuses on two complementary areas:
 
 
 ## Recent update
+* (December 2026) Two papers, Agents That Matter and PICLE-PFN, are accepted at ICLR 2027! 
 * (June 2026) I will be working with [Peniel Argaw](https://www.microsoft.com/en-us/research/people/penielargaw/) and [Tristan Naumann
 ](https://www.microsoft.com/en-us/research/people/tristan/) at Microsoft Research during the summer of 2026!
 * (May 2026) New paper [Agents that Matter: Optimizing Multi-Agent LLMs via Removal-Based Attribution](https://arxiv.org/pdf/2605.27621)!
@@ -47,6 +48,16 @@ My research broadly focuses on two complementary areas:
 
 ## Conference publications
 
+- **Agents that Matter: How Subtle Choices Shape Agent Attribution in Multi-Agent Systems**  
+  **Mingyu Lu**, YuShan Huang, Chris Lin, Su-In Lee  
+  <em>International Conference on Learning Representations (ICLR), 2027</em>    
+  [[paper](https://arxiv.org/pdf/2605.27621)]
+  
+- **A Foundation Model for Policy In-Context Longitudinal Causal Effect Estimation**   
+  Wenxin Chen, Kyra Gan, **Mingyu Lu**, Zilin Jing, Fei Wang, Hoifung Poon, Tristan Naumann, Peniel Argaw    
+  <em>International Conference on Learning Representations (ICLR), 2027</em>    
+  [[paper](https://arxiv.org/pdf/2610.32863)]
+  
 - **SurrogateSHAP: Training-Free Contributor Attribution for Text-to-Image (T2I) Models**  
  **Mingyu Lu**, Soham Gadgil, Chris Lin, Chanwoo Kim, Su-In Lee  
  <em>International Conference on Machine Learning (ICML), 2026</em>  
@@ -88,11 +99,6 @@ Rui Li, Stephanie Hu, Yuria Utsumi, **MingYu Lu**, Prithwish Chakraborty, Daby S
   Qianchu Liu, Sheng Zhang, Guanghui Qin, Jeya Maria Jose Valanarasu, Maximilian Rokuss, **Mingyu Lu**, Timothy Ossowski, Juan Manuel Zambrano Chaves, Cliff Wong, Peniel Argaw, Yashna Hasija, Mu Wei, Wen-wai Yim, Qin Liu, Zilin Jing, Jason Entenmann, Naoto Usuyama, Tristan Naumann, Hoifung Poon  
   *arXiv, 2026*  
   [[paper](https://arxiv.org/pdf/2606.31179)] [[project page](https://microsoft.github.io/HealthAgentBench/)]
-  
-- **Agents that Matter: Optimizing Multi-Agent LLMs via Removal-Based Attribution**  
-  **Mingyu Lu**\*, YuShan Huang\*, Su-In Lee  
-  *Agents in the Wild: Safety, Security, and Beyond at ICLR, 2026*  
-  [[paper](https://arxiv.org/pdf/2605.27621)]
   
 - **ALEX: Automatic Language EXplanations for Interpreting Treatment Effects via Multi-Agents**  
   **Mingyu Lu**, Chanwoo Kim, Nathan J. While, Su-In Lee  
